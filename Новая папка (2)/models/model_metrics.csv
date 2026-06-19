@@ -1,0 +1,6 @@
+﻿Model,Stage,Accuracy,Precision,Recall,F1,ROC_AUC,BestParams
+CatBoost,After tuning,1.0,1.0,1.0,1.0,1.0,"{'depth': 3, 'iterations': 80, 'learning_rate': 0.16}"
+LogisticRegression,After tuning,1.0,1.0,1.0,1.0,1.0,"{'C': 1.0, 'class_weight': None, 'solver': 'lbfgs'}"
+MLPClassifier,After tuning,1.0,1.0,1.0,1.0,1.0,"{'activation': 'relu', 'alpha': 0.0001, 'hidden_layer_sizes': (32,)}"
+RandomForest,After tuning,1.0,1.0,1.0,1.0,1.0,"{'max_depth': None, 'min_samples_split': 2, 'n_estimators': 160}"
+XGBoost,After tuning,0.9836065573770492,1.0,0.9666666666666667,0.9830508474576272,1.0,"{'learning_rate': 0.08, 'max_depth': 2, 'n_estimators': 80}"

@@ -1,0 +1,55 @@
+2026-06-19 14:52:54,942 | user_id=web_caec1234a3 | action=open_page | result=Главная
+2026-06-19 14:52:54,997 | user_id=web_caec1234a3 | action=recommendations | result=count=5
+2026-06-19 14:53:03,632 | user_id=web_caec1234a3 | action=open_page | result=Кластеры
+2026-06-19 14:53:04,013 | user_id=web_caec1234a3 | action=open_page | result=Сравнение моделей
+2026-06-19 15:06:49,763 | user_id=web_7abdeeec16 | action=open_page | result=Главная
+2026-06-19 15:06:49,817 | user_id=web_7abdeeec16 | action=recommendations | result=count=5
+2026-06-19 15:06:59,354 | user_id=web_7abdeeec16 | action=open_page | result=Сравнение моделей
+2026-06-19 15:08:24,303 | user_id=web_04dfbdfcd9 | action=open_page | result=Главная
+2026-06-19 15:08:24,350 | user_id=web_04dfbdfcd9 | action=recommendations | result=count=5
+2026-06-19 15:09:16,697 | user_id=web_04dfbdfcd9 | action=open_page | result=Аналитика
+2026-06-19 15:09:17,895 | user_id=web_04dfbdfcd9 | action=open_page | result=Сравнение моделей
+2026-06-19 15:09:23,285 | user_id=web_04dfbdfcd9 | action=open_page | result=Кластеры
+2026-06-19 15:09:23,402 | user_id=web_04dfbdfcd9 | action=cluster_examples | result=KMeans; cluster=0; count=10
+2026-06-19 15:09:28,758 | user_id=web_04dfbdfcd9 | action=open_page | result=Кластеры
+2026-06-19 15:09:28,830 | user_id=web_04dfbdfcd9 | action=cluster_examples | result=KMeans; cluster=0; count=10
+2026-06-19 15:09:30,417 | user_id=web_04dfbdfcd9 | action=open_page | result=Кластеры
+2026-06-19 15:09:30,566 | user_id=web_04dfbdfcd9 | action=cluster_examples | result=DBSCAN; cluster=-1; count=10
+2026-06-19 15:09:31,591 | user_id=web_04dfbdfcd9 | action=open_page | result=Кластеры
+2026-06-19 15:09:31,689 | user_id=web_04dfbdfcd9 | action=cluster_examples | result=KMeans; cluster=0; count=10
+2026-06-19 15:09:33,652 | user_id=web_04dfbdfcd9 | action=open_page | result=Кластеры
+2026-06-19 15:09:33,737 | user_id=web_04dfbdfcd9 | action=cluster_examples | result=DBSCAN; cluster=-1; count=10
+2026-06-19 15:09:34,871 | user_id=web_04dfbdfcd9 | action=open_page | result=Кластеры
+2026-06-19 15:09:34,966 | user_id=web_04dfbdfcd9 | action=cluster_examples | result=KMeans; cluster=0; count=10
+2026-06-19 15:09:37,187 | user_id=web_04dfbdfcd9 | action=open_page | result=Кластеры
+2026-06-19 15:09:37,263 | user_id=web_04dfbdfcd9 | action=cluster_examples | result=DBSCAN; cluster=-1; count=10
+2026-06-19 15:09:47,548 | user_id=web_04dfbdfcd9 | action=open_page | result=Кластеры
+2026-06-19 15:09:47,625 | user_id=web_04dfbdfcd9 | action=cluster_examples | result=DBSCAN; cluster=1; count=6
+2026-06-19 15:09:49,488 | user_id=web_04dfbdfcd9 | action=open_page | result=Кластеры
+2026-06-19 15:09:49,554 | user_id=web_04dfbdfcd9 | action=cluster_examples | result=DBSCAN; cluster=-1; count=10
+2026-06-19 15:10:01,987 | user_id=web_04dfbdfcd9 | action=open_page | result=Товары
+2026-06-19 15:10:03,033 | user_id=web_04dfbdfcd9 | action=open_page | result=Логи
+2026-06-19 15:13:25,771 | user_id=web_04dfbdfcd9 | action=open_page | result=Логи
+2026-06-19 15:13:31,682 | user_id=web_04dfbdfcd9 | action=open_page | result=Логи
+2026-06-19 15:13:33,879 | user_id=web_04dfbdfcd9 | action=open_page | result=Логи
+2026-06-19 15:13:40,318 | user_id=web_04dfbdfcd9 | action=open_page | result=Логи
+2026-06-19 15:13:56,892 | user_id=web_04dfbdfcd9 | action=open_page | result=Главная
+2026-06-19 15:13:56,951 | user_id=web_04dfbdfcd9 | action=recommendations | result=count=5
+2026-06-19 15:13:58,212 | user_id=web_04dfbdfcd9 | action=open_page | result=Логи
+2026-06-19 15:14:00,610 | user_id=web_04dfbdfcd9 | action=open_page | result=Логи
+2026-06-19 15:15:21,348 | user_id=web_3b40ecf3ea | action=open_page | result=Главная
+2026-06-19 15:15:21,409 | user_id=web_3b40ecf3ea | action=recommendations | result=count=5
+2026-06-19 15:15:30,040 | user_id=web_3b40ecf3ea | action=open_page | result=Аналитика
+2026-06-19 15:15:31,161 | user_id=web_3b40ecf3ea | action=open_page | result=Логи
+2026-06-19 15:15:37,538 | user_id=web_3b40ecf3ea | action=open_page | result=Логи
+2026-06-19 15:53:10,270 | user_id=web_d5e70ba38c | action=open_page | result=Главная
+2026-06-19 15:53:10,281 | user_id=web_d5e70ba38c | action=recommendations | result=count=5
+2026-06-19 15:54:37,573 | user_id=web_d5e70ba38c | action=open_page | result=Аналитика
+2026-06-19 15:54:38,902 | user_id=web_d5e70ba38c | action=open_page | result=Сравнение моделей
+2026-06-19 15:54:40,652 | user_id=web_d5e70ba38c | action=open_page | result=Аналитика
+2026-06-19 15:54:41,880 | user_id=web_d5e70ba38c | action=open_page | result=Сравнение моделей
+2026-06-19 15:54:42,827 | user_id=web_d5e70ba38c | action=open_page | result=Кластеры
+2026-06-19 15:54:42,859 | user_id=web_d5e70ba38c | action=cluster_examples | result=KMeans; cluster=0; count=10
+2026-06-19 15:54:45,432 | user_id=web_d5e70ba38c | action=open_page | result=Главная
+2026-06-19 15:54:45,442 | user_id=web_d5e70ba38c | action=recommendations | result=count=5
+2026-06-19 15:54:47,715 | user_id=web_d5e70ba38c | action=open_page | result=Логи
